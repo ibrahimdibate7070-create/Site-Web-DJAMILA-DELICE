@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Djamila Délice | Saveurs Authentiques du Mali</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Poppins pour un look moderne -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome pour les icônes -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Styles personnalisés externes -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-stone-50 text-gray-800">
+
+    <!-- HEADER / NAVIGATION -->
+    <header class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-orange-600">
+                DJAMILA <span class="text-green-700">DÉLICE</span>
+            </div>
+            
+            <!-- Menu Desktop -->
+            <ul class="hidden md:flex space-x-8 font-medium">
+                <li><a href="#accueil" class="hover:text-orange-600 transition">Accueil</a></li>
+                <li><a href="#menu" class="hover:text-orange-600 transition">Menu</a></li>
+                <li><a href="#galerie" class="hover:text-orange-600 transition">Galerie</a></li>
+                <li><a href="#reservation" class="hover:text-orange-600 transition">Réservation</a></li>
+                <li><a href="#a-propos" class="hover:text-orange-600 transition">À Propos</a></li>
+                <li><a href="#contact" class="hover:text-orange-600 transition">Contact</a></li>
+            </ul>
+
+            <!-- Bouton Commander -->
+            <div class="hidden md:block">
+                <a href="#reservation" class="bg-orange-600 text-white px-6 py-2 rounded-full hover:bg-orange-700 transition shadow-lg">
+                    Réserver une Table
+                </a>
+            </div>
+
+            <!-- Menu Mobile Toggle -->
+            <button id="menu-btn" class="md:hidden text-2xl">
+                <i class="fas fa-bars"></i>
+            </button>
+        </nav>
+
+        <!-- Menu Mobile Sidebar -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t p-6 space-y-4">
+            <a href="#accueil" class="block hover:text-orange-600">Accueil</a>
+            <a href="#menu" class="block hover:text-orange-600">Menu</a>
+            <a href="#galerie" class="block hover:text-orange-600">Galerie</a>
+            <a href="#reservation" class="block hover:text-orange-600">Réservation</a>
+            <a href="#a-propos" class="block hover:text-orange-600">À Propos</a>
+            <a href="#contact" class="block hover:text-orange-600">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION HERO SLIDER -->
+        <section id="accueil" class="relative h-screen overflow-hidden">
+            <!-- Slides Container -->
+            <div id="hero-slider" class="h-full relative">
+                <!-- Slide 1 -->
+                <div class="slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-100 flex items-center justify-center text-center text-white px-4" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1512621776951-a57141f2eefd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center;">
+                    <div class="max-w-3xl transform transition-all duration-700 translate-y-0 opacity-100 slide-content">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6">Le Goût du Mali à Votre Table</h1>
+                        <p class="text-xl mb-8 text-gray-200">Découvrez l'authenticité du Tieboudienne et bien d'autres délices.</p>
+                        <a href="#menu" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-full text-lg font-semibold transition inline-block">Voir le Menu</a>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 flex items-center justify-center text-center text-white px-4" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center;">
+                    <div class="max-w-3xl transform transition-all duration-700 translate-y-10 opacity-0 slide-content">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6">Des Ingrédients Frais & Bios</h1>
+                        <p class="text-xl mb-8 text-gray-200">La qualité et la tradition dans chaque bouchée préparée avec amour.</p>
+                        <a href="#reservation" class="bg-green-700 hover:bg-green-800 text-white px-8 py-3 rounded-full text-lg font-semibold transition inline-block">Réserver une Table</a>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="slide absolute inset-0 transition-opacity duration-1000 ease-in-out opacity-0 flex items-center justify-center text-center text-white px-4" style="background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1547592166-23ac45744acd?ixlib=rb-1.2.1&auto=format&fit=crop&w=1350&q=80'); background-size: cover; background-position: center;">
+                    <div class="max-w-3xl transform transition-all duration-700 translate-y-10 opacity-0 slide-content">
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6">Savourez le Mafé Authentique</h1>
+                        <p class="text-xl mb-8 text-gray-200">Une explosion de saveurs africaines par nos chefs expérimentés.</p>
+                        <a href="#menu" class="bg-orange-600 hover:bg-orange-700 text-white px-8 py-3 rounded-full text-lg font-semibold transition inline-block">Découvrir nos Plats</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slider Controls -->
+            <button id="prev-slide" class="absolute left-6 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition z-10">
+                <i class="fas fa-chevron-left"></i>
+            </button>
+            <button id="next-slide" class="absolute right-6 top-1/2 -translate-y-1/2 bg-white/20 hover:bg-white/40 text-white w-12 h-12 rounded-full backdrop-blur-md flex items-center justify-center transition z-10">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+            <!-- Slider Dots -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex space-x-3 z-10">
+                <div class="dot w-3 h-3 rounded-full bg-white/50 cursor-pointer transition-all duration-300 active-dot scale-125 bg-white"></div>
+                <div class="dot w-3 h-3 rounded-full bg-white/50 cursor-pointer transition-all duration-300"></div>
+                <div class="dot w-3 h-3 rounded-full bg-white/50 cursor-pointer transition-all duration-300"></div>
+            </div>
+        </section>
+
+        <!-- SECTION MENU HIGHLIGHT -->
+        <section id="menu" class="py-20 container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gray-900 mb-4">Nos Spécialités</h2>
+                <div class="w-24 h-1 bg-orange-600 mx-auto"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+                <!-- Plat 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Tieboudienne" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Tieboudienne</h3>
+                        <p class="text-gray-600 mb-4">Le riz au poisson légendaire, préparé avec des légumes frais et des épices secrètes.</p>
+                        <span class="text-orange-600 font-bold text-xl">15.00 €</span>
+                    </div>
+                </div>
+
+                <!-- Plat 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Mafé" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Mafé au Bœuf</h3>
+                        <p class="text-gray-600 mb-4">Une sauce onctueuse à la pâte d'arachide accompagnée de riz blanc parfumé.</p>
+                        <span class="text-orange-600 font-bold text-xl">12.50 €</span>
+                    </div>
+                </div>
+
+                <!-- Plat 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-xl hover:scale-105 transition duration-300">
+                    <img src="https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Yassa" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold mb-2">Yassa Poulet</h3>
+                        <p class="text-gray-600 mb-4">Poulet mariné au citron et oignons caramélisés, un délice acidulé.</p>
+                        <span class="text-orange-600 font-bold text-xl">13.00 €</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION GALERIE -->
+        <section id="galerie" class="py-20 bg-stone-50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-4xl font-bold text-gray-900 mb-4">L'Ambiance en Images</h2>
+                    <div class="w-24 h-1 bg-orange-600 mx-auto mb-4"></div>
+                    <p class="text-gray-600">Un aperçu de nos plats et de notre restaurant.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=500&q=60" alt="Plat 1" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1551782450-a2132b4ba21d?auto=format&fit=crop&w=500&q=60" alt="Restaurant" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64 md:row-span-2 md:h-full">
+                        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=500&q=60" alt="Plat 2" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=500&q=60" alt="Service" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=500&q=60" alt="Plat 3" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=500&q=60" alt="Chef" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                    <div class="overflow-hidden rounded-xl h-64">
+                        <img src="https://images.unsplash.com/photo-1590846406792-0adc7f938f1d?auto=format&fit=crop&w=500&q=60" alt="Cocktail" class="w-full h-full object-cover hover:scale-110 transition duration-500 cursor-pointer">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION RÉSERVATION -->
+        <section id="reservation" class="py-20 bg-stone-100">
+            <div class="container mx-auto px-6">
+                <div class="max-w-4xl mx-auto bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                    <div class="md:w-1/3 bg-green-700 p-10 text-white flex flex-col justify-center">
+                        <h2 class="text-3xl font-bold mb-6">Réserver une Table</h2>
+                        <p class="mb-6">Assurez-vous d'avoir votre place pour une expérience culinaire inoubliable.</p>
+                        <div class="flex items-center space-x-3 mb-4">
+                            <i class="fas fa-clock"></i>
+                            <span>Ouvert : 12h00 - 23h00</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-calendar-alt"></i>
+                            <span>7j / 7</span>
+                        </div>
+                    </div>
+                    <div class="md:w-2/3 p-10">
+                        <form id="reservation-form" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Date</label>
+                                <input type="date" required class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-green-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Heure</label>
+                                <select required class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-green-600 outline-none">
+                                    <option value="">Choisir...</option>
+                                    <option>12:00</option>
+                                    <option>13:00</option>
+                                    <option>19:00</option>
+                                    <option>20:00</option>
+                                    <option>21:00</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Nombre de personnes</label>
+                                <input type="number" min="1" max="20" placeholder="Ex: 4" required class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-green-600 outline-none">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2">Téléphone</label>
+                                <input type="tel" placeholder="Votre numéro" required class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-green-600 outline-none">
+                            </div>
+                            <div class="md:col-span-2">
+                                <button type="submit" class="w-full bg-green-700 text-white font-bold py-4 rounded-xl hover:bg-green-800 transition shadow-lg">Confirmer la Réservation</button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION À PROPOS -->
+        <section id="a-propos" class="py-20 bg-stone-100">
+            <div class="container mx-auto px-6 flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cuisine" class="rounded-3xl shadow-2xl">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-4xl font-bold mb-6">L'Histoire de Djamila Délice</h2>
+                    <p class="text-gray-700 text-lg mb-6 leading-relaxed">
+                        Chez Djamila Délice, nous croyons que la cuisine est le cœur de la culture. Depuis plus de 10 ans, nous partageons les saveurs riches et généreuses du Mali avec nos clients. Chaque plat est préparé avec des ingrédients frais, en respectant les recettes traditionnelles transmises de génération en génération.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6">
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-600 text-xl"></i>
+                            <span class="font-semibold">Produits Frais</span>
+                        </div>
+                        <div class="flex items-center space-x-3">
+                            <i class="fas fa-check-circle text-green-600 text-xl"></i>
+                            <span class="font-semibold">Recettes Maison</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION CONTACT -->
+        <section id="contact" class="py-20 container mx-auto px-6">
+            <div class="bg-white rounded-3xl shadow-2xl overflow-hidden flex flex-col md:flex-row">
+                <div class="md:w-1/2 bg-orange-600 p-12 text-white">
+                    <h2 class="text-3xl font-bold mb-8">Nous Contacter</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start space-x-4">
+                            <i class="fas fa-map-marker-alt mt-1"></i>
+                            <p>Rue 123, Bamako, Mali <br> Quartier ACI 2000</p>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-phone"></i>
+                            <p>+223 70 00 00 00</p>
+                        </div>
+                        <div class="flex items-center space-x-4">
+                            <i class="fas fa-envelope"></i>
+                            <p>contact@djamiladelice.com</p>
+                        </div>
+                    </div>
+                    <div class="mt-12 flex space-x-6 text-2xl">
+                        <a href="#" class="hover:text-orange-200"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-orange-200"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-orange-200"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 p-12">
+                    <form class="space-y-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Nom Complet</label>
+                            <input type="text" class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-orange-600 outline-none" placeholder="Votre nom">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-orange-600 outline-none" placeholder="votre@email.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Message</label>
+                            <textarea class="w-full px-4 py-3 rounded-xl border focus:ring-2 focus:ring-orange-600 outline-none h-32" placeholder="Comment pouvons-nous vous aider ?"></textarea>
+                        </div>
+                        <button class="w-full bg-orange-600 text-white font-bold py-4 rounded-xl hover:bg-orange-700 transition">Envoyer le Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold text-orange-600 mb-6">
+                DJAMILA <span class="text-green-700">DÉLICE</span>
+            </div>
+            <p class="text-gray-400 mb-8 max-w-md mx-auto">La meilleure cuisine malienne en ville. Goûtez à la tradition, savourez l'excellence.</p>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
+                <p>&copy; 2026 Djamila Délice. Tous droits réservés.</p>
+                <div class="mt-4 md:mt-0 flex space-x-6">
+                    <a href="#" class="hover:text-white">Mentions Légales</a>
+                    <a href="#" class="hover:text-white">Politique de Confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/script.js"></script>
+</body>
+</html>

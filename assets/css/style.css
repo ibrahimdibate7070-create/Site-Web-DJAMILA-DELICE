@@ -1,0 +1,59 @@
+/* 
+   DJAMILA DÉLICE - Styles principaux
+   Expert Web Dev - 2026
+*/
+
+/* Configuration de base */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Styles du Hero Slider */
+.slide {
+    transition: opacity 1000s ease-in-out;
+}
+
+.slide-content {
+    transition: all 0.7s ease-in-out;
+}
+
+/* Classes utilitaires pour le slider (gérées par JS) */
+.active-dot {
+    background-color: white !important;
+    transform: scale(1.25);
+}
+
+/* Animations personnalisées */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+/* Optimisation pour les images de la galerie */
+#galerie img {
+    transition: transform 0.5s ease;
+}
+
+#galerie img:hover {
+    transform: scale(1.1);
+}
+
+/* Styles du Header au Scroll */
+header.scrolled {
+    background-color: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(8px);
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+}
